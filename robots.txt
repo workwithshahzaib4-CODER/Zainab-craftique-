@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://workwithshahzaib4-coder.github.io/Zainab-craftique-/sitemap.xml
